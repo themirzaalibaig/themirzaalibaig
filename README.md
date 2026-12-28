@@ -75,12 +75,6 @@ Full stack developer in Karachi, Pakistan. I build web platforms, mobile apps an
 - **MERN stack developer**, Now Posh (Dec 2024 to Aug 2025)
 - **Instructor**, Aptech (Sep 2023 to Jan 2025)
 
-## GitHub stats
-
-![Mirza Ali Baig's GitHub stats](https://github-readme-stats.vercel.app/api?username=themirzaalibaig&show_icons=true&theme=radical)
-
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=themirzaalibaig&layout=compact&theme=radical)
-
 ## Contact
 
 - Website: [themirzaalibaig.com](https://www.themirzaalibaig.com)
